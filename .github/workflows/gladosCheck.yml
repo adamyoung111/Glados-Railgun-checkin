@@ -8,7 +8,7 @@ on:
       - 'README.md'
       - 'imgs/'
   schedule:
-    - cron: '30 03 * * *'
+    - cron: '30 00 * * *'
   watch:
     types: started
 
